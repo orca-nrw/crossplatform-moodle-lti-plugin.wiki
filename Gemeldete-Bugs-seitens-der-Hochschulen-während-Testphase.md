@@ -10,7 +10,7 @@
 | HS Niederrhein        | Irina Hoermann  | 05.10.2022  | Usability im Plugin                                               | ORCA-1025    | to Do      |
 | HS Niederrhein        | Irina Hoermann  | 05.10.2022  | Als Student die eigenen Testergebnisse im Provider sehen          | ORCA-1021    | to Do      |
 | HS Niederrhein        | Irina Hoermann  | 05.10.2022  | Name des ORCA Inhaltes soll nach Auswahl des ORCA Inhaltes sichtbar sein |ORCA-1020 | to Do   |
-| HS Niederrhein        | Irina Hoermann  | 05.10.2022  | Elemente im Brotkrumen                                            | ORCA-1019    |Feat request |
+| HS Niederrhein        | Irina Hoermann  | 05.10.2022  | Elemente im Brotkrumen                                            | ORCA-1019    |Feature request |
 | HS Niederrhein        | Indira Ceylan   | 29.09.2022  | Vorschlag/Tipp einer Mitarbeiterin der HS Niederrhein             |  ORCA-917    | to Do      |
 
 
