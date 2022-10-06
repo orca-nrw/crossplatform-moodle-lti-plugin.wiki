@@ -1,8 +1,8 @@
-| Uni                   | Gemeldet von    | Gemeldet an |     Fehlerbeschreibung          | JIRA-Ticket   | ORCA Status |
-|-----------------------|-----------------|-------------|---------------------------------|-------------- |-------------|
-| Uni Münster           | Nina Hermann    | 28.09.2022  | ORCA-123                        |  ORCA-892     |             | 
-| Uni Münster           | Nina Hermann    | 28.09.2022  |                                 |  ORCA-905     |             |             
-| Uni Münster           | Nina Hermann    | 28.09.2022  |                                 |  ORCA-906     |             |
+| Uni                   | Gemeldet von    | Gemeldet an |     Fehlerbeschreibung                                         | JIRA-Ticket   | ORCA Status |
+|-----------------------|-----------------|-------------|----------------------------------------------------------------|-------------- |-------------|
+| Uni Münster           | Nina Hermann    | 28.09.2022  | Check why 'open in new tab leads to another 'open tool tab'    |  ORCA-892     | to Do       | 
+| Uni Münster           | Nina Hermann    | 28.09.2022  |                                                                |  ORCA-905     |             |             
+| Uni Münster           | Nina Hermann    | 28.09.2022  |                                                                |  ORCA-906     |             |
 | Uni Münster           | Nina Hermann    | 28.09.2022  |
 | Uni Münster           | Nina Hermann    | 28.09.2022  |
 | Uni Münster           | Nina Hermann    | 28.09.2022  |
