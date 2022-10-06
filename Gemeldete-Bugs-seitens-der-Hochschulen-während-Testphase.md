@@ -13,7 +13,7 @@
 | HS Niederrhein        | Irina Hoermann  | 05.10.2022  | Elemente im Brotkrumen                                            | ORCA-1019    |Feature request |
 | HS Niederrhein        | Indira Ceylan   | 29.09.2022  | Vorschlag/Tipp einer Mitarbeiterin der HS Niederrhein             |  ORCA-917    | to Do      |
 | ORCA/Ampada           | Kai Krebs       | 22.09.2022  | ORCA Password should be hidden Moodle Client Website Administration | ORCA-868   | QA dev|
-
+| ORCA/Ampada           | Kai Krebs       | 05.09.2022  | Ilias Client 7.12 - Visual Bug "Auswählen" Button                 | ORCA - 694   | to do      | 
 
 
 
