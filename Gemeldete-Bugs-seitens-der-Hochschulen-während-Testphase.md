@@ -5,7 +5,7 @@
 | Uni Münster           | Nina Hermann    | 28.09.2022  | Issue regarding coding Moodle code style                          |  ORCA-906    | to Do      |
 | Uni Münster           | Nina Hermann    | 28.09.2022  | Improvement: Bad coding style in java script call                 |  ORCA-907    | to Do      |  
 | Uni Münster           | Nina Hermann    | 28.09.2022  | Moodle Plugin Improvement: Testing connection page                |  ORCA-909    | to Do      | 
-| Uni Münster           | Nina Hermann    | 28.09.2022  | Incompatible usage of core_course\local\entity\content_item::__construct() | ORCA-911| to Do |
+| Uni Münster           | Nina Hermann    | 28.09.2022  | Incompatible usage of core_course\local\entity\content_item::__construct() | ORCA-911| WIP |
 | Uni Münster           | Nina Hermann    | 28.09.2022  |
 | HS Niederrhein        | Irina Hoermann  | 05.10.2022  |
 | HS Niederrhein        | Irina Hoermann  | 05.10.2022  |
