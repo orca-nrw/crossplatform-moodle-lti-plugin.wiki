@@ -7,10 +7,10 @@
 | Uni Münster           | Nina Hermann    | 28.09.2022  | Moodle Plugin Improvement: Testing connection page                |  ORCA-909    | to Do      | 
 | Uni Münster           | Nina Hermann    | 28.09.2022  | Incompatible usage of core_course\local\entity\content_item::__construct() | ORCA-911| WIP |
 | Uni Münster           | Nina Hermann    | 28.09.2022  | Array and resource mixing                                         | ORCA-910     | WIP        |  
-| HS Niederrhein        | Irina Hoermann  | 05.10.2022  |
-| HS Niederrhein        | Irina Hoermann  | 05.10.2022  |
-| HS Niederrhein        | Irina Hoermann  | 05.10.2022  |
-| HS Niederrhein        | Irina Hoermann  | 05.10.2022  |
+| HS Niederrhein        | Irina Hoermann  | 05.10.2022  | Usability im Plugin                                               | ORCA-1025    | to Do      |
+| HS Niederrhein        | Irina Hoermann  | 05.10.2022  | Als Student die eigenen Testergebnisse im Provider sehen          | ORCA-1021    | to Do      |
+| HS Niederrhein        | Irina Hoermann  | 05.10.2022  | Name des ORCA Inhaltes soll nach Auswahl des ORCA Inhaltes sichtbar sein |ORCA-1020 | to Do   |
+| HS Niederrhein        | Irina Hoermann  | 05.10.2022  | Elemente im Brotkrumen                                            | ORCA-1019    |Feat request |
 | HS Niederrhein        | Indira Ceylan   | 29.09.2022  | Vorschlag/Tipp einer Mitarbeiterin der HS Niederrhein             |  ORCA-917    | to Do      |
 
 
