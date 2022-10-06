@@ -1,7 +1,7 @@
-| Uni        | Gemeldet von    | Gemeldet an | JIRA-Ticket | JIRA-Ticket | ORCA Status |
-|------------|-----------------|-------------|-------------|-------------|-------------|
-| Uni Bochum |                 | 05.10.2022  | ORCA-123    |             | In Progress |
-|            |                 |             |             |             |
+| Uni        | Gemeldet von    | Gemeldet an | Fehlerbeschreibung | JIRA-Ticket | ORCA Status |
+|------------|-----------------|-------------|--------------------|-------------|-------------|
+| Uni Bochum |                 | 05.10.2022  | ORCA-123           | ORCA-123    | In Progress |
+|            |                 |             |                    |             |             |
 
 
 
