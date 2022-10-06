@@ -1,10 +1,10 @@
-| Uni        | Gemeldet von    | Gemeldet an | Fehlerbeschreibung | JIRA-Ticket | ORCA Status |
-|------------|-----------------|-------------|--------------------|-------------|-------------|
-| Uni Bochum |                 | 05.10.2022  | ORCA-123           | ORCA-123    | In Progress |
-|            |                 |             |                    |             |             |
-
-
-
+| Uni                   | Gemeldet von    | Gemeldet an |     Fehlerbeschreibung          | JIRA-Ticket   | ORCA Status |
+|-----------------------|-----------------|-------------|---------------------------------|-------------- |-------------|
+| Uni Münster           | Nina Hermann                | 05.10.2022  | ORCA-123                        |               |             | 
+| Uni Münster           | Nina Hermann                |             |                                 |               |             |             
+| Uni Münster           | Nina Hermann                |             |                                  
+| Uni Münster           | Nina Hermann
+| Uni Münster           | Nina Hermann
 
 
 
