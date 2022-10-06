@@ -1,4 +1,4 @@
-| Uni                   | Gemeldet von    | Gemeldet am |     Fehlerbeschreibung                                            | JIRA-Ticket  | ORCA Status|
+| Uni                   | Gemeldet von    | Gemeldet am |     Fehlerbeschreibung                                            | JIRA-Ticket (ORCA-intern)  | ORCA Status|
 |-----------------------|-----------------|-------------|-------------------------------------------------------------------|--------------|------------|
 | Uni Münster           | Nina Hermann    | 28.09.2022  | Check why 'open in new tab leads to another 'open tool tab'       |  ORCA-892    | To Do      | 
 | Uni Münster           | Nina Hermann    | 28.09.2022  | Visual Bug in Moodle Version 4.0                                  |  ORCA-905    | To Do      |             
