@@ -1,11 +1,11 @@
-| Gemeldet von          | Gemeldet am |     Fehlerbeschreibung  / Feature Request                         | JIRA-Ticketnummer (ORCA-intern)| ORCA Status| 
+| Gemeldet von          | Gemeldet am |     Fehlerbeschreibung  / Feature Request                         | JIRA-Ticketnummer (ORCA-intern) / Prio| ORCA Status| 
 |-----------------------|-------------|-------------------------------------------------------------------|---------|------------|
 | Universität Münster   | 28.09.2022  | Check why 'open in new tab leads to another 'open tool tab'       |  892    | To Do      | 
 | Universität Münster   | 28.09.2022  | Visual Bug in Moodle Version 4.0                                  |  905    | To Do      |             
 | Universität Münster   | 28.09.2022  | Issue regarding coding Moodle code style                          |  906    | To Do      |
 | Universität Münster   | 28.09.2022  | Improvement: Bad coding style in java script call                 |  907    | To Do      |  
 | Universität Münster   | 28.09.2022  | Moodle Plugin Improvement: Testing connection page                |  909    | To Do      | 
-| Universität Münster   | 28.09.2022  | Incompatible usage of core_course\local\entity\content_item::__construct() | 911| QA Dev|
+| Universität Münster   | 28.09.2022  | Incompatible usage of core_course\local\entity\content_item::__construct() | 911 sehr hoch| QA Dev Done|
 | Universität Münster   | 28.09.2022  | Array and resource mixing                                         | 910     | in Arbeit     |  
 | Hochschule Niederrhein| 05.10.2022  | Usability im Plugin (siehe Testfall Moodle)                       | 1025    | To Do      |
 | Hochschule Niederrhein| 05.10.2022  | Als Student die eigenen Testergebnisse im Provider sehen (siehe Testfall Moodle) | 1021  | To Do |
