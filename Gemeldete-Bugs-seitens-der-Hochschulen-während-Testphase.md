@@ -5,7 +5,7 @@
 | Universität Münster   | 28.09.2022  | Issue regarding coding Moodle code style                          |  906    | To Do      |
 | Universität Münster   | 28.09.2022  | Improvement: Bad coding style in java script call                 |  907    | To Do      |  
 | Universität Münster   | 28.09.2022  | Moodle Plugin Improvement: Testing connection page                |  909    | To Do      | 
-| Universität Münster   | 28.09.2022  | Incompatible usage of core_course\local\entity\content_item::__construct() | 911 sehr hoch| QA Dev Done|
+| Universität Münster   | 28.09.2022  | Incompatible usage of core_course\local\entity\content_item::__construct() | 911 / sehr hoch| QA Dev Done|
 | Universität Münster   | 28.09.2022  | Array and resource mixing                                         | 910     | in Arbeit     |  
 | Hochschule Niederrhein| 05.10.2022  | Usability im Plugin (siehe Testfall Moodle)                       | 1025    | To Do      |
 | Hochschule Niederrhein| 05.10.2022  | Als Student die eigenen Testergebnisse im Provider sehen (siehe Testfall Moodle) | 1021  | To Do |
