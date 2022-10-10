@@ -1,4 +1,4 @@
-| Gemeldet von          | Gemeldet am |     Fehlerbeschreibung  / Feature Request                         | JIRA-Ticketnummer (ORCA-intern)| ORCA Status| Prio |
+| Gemeldet von          | Gemeldet am |     Fehlerbeschreibung  / Feature Request                         | JIRA-Ticketnummer (ORCA-intern)| ORCA Status| 
 |-----------------------|-------------|-------------------------------------------------------------------|---------|------------|
 | Universität Münster   | 28.09.2022  | Check why 'open in new tab leads to another 'open tool tab'       |  892    | To Do      | 
 | Universität Münster   | 28.09.2022  | Visual Bug in Moodle Version 4.0                                  |  905    | To Do      |             
